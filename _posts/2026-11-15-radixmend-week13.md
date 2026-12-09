@@ -1,6 +1,6 @@
 ---
 title: "[RadixMend 13주차] 네 모듈 통합 검증과 모듈 C를 overlap 스케줄에서 돌리기"
-date: 2026-11-22 21:00:00 +0900
+date: 2026-11-15 21:00:00 +0900
 categories: [개발]
 tags: [radixmend, sglang, integration, overlap-scheduling]
 ---

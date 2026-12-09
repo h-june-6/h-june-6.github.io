@@ -1,6 +1,6 @@
 ---
 title: "[RadixMend 9주차] 모듈 C: 고칠 수 없는 2비트 오류를 요청 재계산으로 복구하기"
-date: 2026-10-25 21:00:00 +0900
+date: 2026-10-18 21:00:00 +0900
 categories: [개발]
 tags: [radixmend, sglang, kv-cache, scheduler, recovery]
 ---

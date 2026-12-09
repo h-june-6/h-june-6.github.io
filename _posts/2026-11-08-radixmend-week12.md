@@ -1,6 +1,6 @@
 ---
 title: "[RadixMend 12주차] 모듈 B 마무리: 검사 커널 합치기와 free_pages·seq_lens 보호"
-date: 2026-11-15 21:00:00 +0900
+date: 2026-11-08 21:00:00 +0900
 categories: [개발]
 tags: [radixmend, sglang, secded, ecc, profiling]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "[RadixMend 11주차] 모듈 B: 트리 노드와 req_to_token의 slot 번호에 ECC 넣기"
-date: 2026-11-08 21:00:00 +0900
+date: 2026-11-01 21:00:00 +0900
 categories: [개발]
 tags: [radixmend, sglang, secded, ecc, triton]
 ---

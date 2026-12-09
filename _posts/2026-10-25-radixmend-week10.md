@@ -1,6 +1,6 @@
 ---
 title: "[RadixMend 10주차] 모듈 D: 공유 prefix 사본으로 2비트 오류를 재계산 없이 되돌리기"
-date: 2026-11-01 21:00:00 +0900
+date: 2026-10-25 21:00:00 +0900
 categories: [개발]
 tags: [radixmend, sglang, kv-cache, replica, cuda-graph]
 ---
